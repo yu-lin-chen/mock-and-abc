@@ -1,0 +1,9 @@
+write_aiger -h
+quit
+exact_map -h
+read_aiger /home/yulin/testcase/epfl/adder.aig
+exact_map -g
+ps -g
+exact_map -x
+ps -x
+quit
